@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Environment variables
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+
+# Runtime
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# Editor/IDE
+.idea/
+*.swp
+
+# Coverage reports
+coverage/
+
+# Build
+dist/
+config.bat
